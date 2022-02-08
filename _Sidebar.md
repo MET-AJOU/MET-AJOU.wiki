@@ -1,18 +1,11 @@
-# 👬  [MET:AJOU](https://github.com/MET-AJOU/MET-AJOU/wiki)
+# [MET:AJOU](https://github.com/MET-AJOU/MET-AJOU/wiki)
 
-# [기본규칙]()
+# [👬 참여 인원](https://github.com/MET-AJOU/MET-AJOU/wiki/%EC%B0%B8%EC%97%AC-%EC%9D%B8%EC%9B%90)
 
-# 🔧[ 기술 스택]()
+# [📒 규칙](https://github.com/MET-AJOU/MET-AJOU/wiki/%EA%B7%9C%EC%B9%99)
 
-# 📒 [ 학습](https://github.com/MET-AJOU/MET-AJOU/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C)
+# [🔧 기술 스택](https://github.com/MET-AJOU/MET-AJOU/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
-# <img src="https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png" width="30" height="30" />  깃 전략
-[Git Branch 전략](https://blog.appkr.dev/learn-n-think/comparing-workflows/#32-%EC%9D%B4%EB%A0%A5%EC%9D%84-%EA%B8%B0%EB%A1%9D%ED%95%98%EB%8A%94-%EB%B8%8C%EB%9E%9C%EC%B9%98)
+# [ 개발 이슈 ](https://github.com/MET-AJOU/MET-AJOU/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%8A%88)
 
-[Git Commit Message 규칙](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Git-Commit-Message-%EA%B7%9C%EC%B9%99)
-
-# 📅 [ 개발 일정]()
-
-# 🙆🏻 [ 데일리 스크럼]()
- 
-# 🎸 [ 기타]()
+# [🙆🏻 스크럼]()
