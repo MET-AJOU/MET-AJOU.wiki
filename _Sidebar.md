@@ -4,6 +4,8 @@
 
 # [📒 규칙](https://github.com/MET-AJOU/MET-AJOU/wiki/%EA%B7%9C%EC%B9%99)
 
+# [🛩️ 온보딩](https://github.com/MET-AJOU/MET-AJOU/wiki/%EC%98%A8%EB%B3%B4%EB%94%A9)
+
 # [🔧 기술 스택](https://github.com/MET-AJOU/MET-AJOU/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 # [ 개발 이슈 ](https://github.com/MET-AJOU/MET-AJOU/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%8A%88)
